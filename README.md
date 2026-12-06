@@ -96,7 +96,7 @@ mulle-sde env --os-linux set MULLE_CRAFT_SDKS "cosmopolitan:musl:default"
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-markdown to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-markdown to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/mulle-markdown
@@ -106,7 +106,7 @@ mulle-sde add github:MulleWeb/mulle-markdown
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-markdown and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-markdown and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
