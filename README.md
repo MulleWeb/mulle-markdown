@@ -24,7 +24,20 @@ makes it convenient for quick previewing of markdown files.
 ## Usage
 
 ```
-task 2133851 could not launch /home/nat/.mulle/var/cache/sde/mulle-markdown-9ced2566/kitchen/cosmopolitan-Default/Debug/mulle-markdown (8:Exec format error)
+Usage:
+   mulle-markdown [options]
+
+   Reads markdown from stdin, writes it to stdout.
+
+Options:
+   -c         : emit link to "style.css" (implies -w)
+   -i         : inline "style.css" into HTML head (implies -w)
+   -m         : inline a hardcoded style.css (implies -w)
+   -p         : emit link to Pico CSS via CDN (implies -w)
+   -t <title> : set title of HTML document (implies -w)
+   -w         : wrap with HTML header and footer
+   --version  : print program version and exit
+
 ```
 
 
@@ -119,10 +132,10 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [mulle-cosmopolitan](https://github.com/mulle-cc/mulle-cosmopolitan)             | 🎪 Install the prebuilt [Cosmopolitan](//justine.lol/cosmopolitan/index.html)
-| [mulle-cosmopolitan-cc](https://github.com/mulle-cc/mulle-cosmopolitan-cc)             | 🎪 Compiler wrappers that build Cosmopolitan (4.x) static APE executables
-| [mulle-musl](https://github.com/mulle-cc/mulle-musl)             | 🐚 Build the musl C library for static executables
-| [mulle-musl-cc](https://github.com/mulle-cc/mulle-musl-cc)             | 🐚 Add -static flag to musl-gcc (and clang)
+| [mulle-cosmopolitan](https://github.com/mulle-cc/mulle-cosmopolitan)             | 
+| [mulle-cosmopolitan-cc](https://github.com/mulle-cc/mulle-cosmopolitan-cc)             | 
+| [mulle-musl](https://github.com/mulle-cc/mulle-musl)             | 
+| [mulle-musl-cc](https://github.com/mulle-cc/mulle-musl-cc)             | 
 | [MulleHoedown](https://github.com/MulleWeb/MulleHoedown)             | 💃🏼 Markdown support for mulle-objc
 | [MulleObjC-startup](https://github.com/mulle-objc/MulleObjC-startup)             | ▶️  Startup code for MulleObjC
 

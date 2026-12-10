@@ -14,7 +14,6 @@
    dependencies =
    (
       {
-         description="🎪 Install the prebuilt [Cosmopolitan](//justine.lol/cosmopolitan/index.html)";
          domain="github";
          name="mulle-cosmopolitan";
          repo="mulle-cosmopolitan";
@@ -22,7 +21,6 @@
          user="mulle-cc";
       },
       {
-         description="🎪 Compiler wrappers that build Cosmopolitan (4.x) static APE executables";
          domain="github";
          name="mulle-cosmopolitan-cc";
          repo="mulle-cosmopolitan-cc";
@@ -30,7 +28,6 @@
          user="mulle-cc";
       },
       {
-         description="🐚 Build the musl C library for static executables";
          domain="github";
          name="mulle-musl";
          repo="mulle-musl";
@@ -38,7 +35,6 @@
          user="mulle-cc";
       },
       {
-         description="🐚 Add -static flag to musl-gcc (and clang)";
          domain="github";
          name="mulle-musl-cc";
          repo="mulle-musl-cc";
