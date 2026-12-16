@@ -2,6 +2,7 @@
 
 
 
+
 * document -c, -i, -m, -p, -t `<title>`, -w and --version in the usage text
 * replace the stale usage example in the README with the actual option list
 
